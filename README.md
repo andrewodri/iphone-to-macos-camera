@@ -1,8 +1,8 @@
 # iPhone to macOS camera
 
-If you're anything like me, you've probably got an iPhone that is a couple of generations old sitting unused in a box. Now that you're locked in your home becuase of the little SARS-CoV-2 virii floating around these days, you may need video conferencing _and_ screen sharing on the same call; the days of flubbing it with your iPad are over. Of course, you MacBook has a camera built in, but it sucks, and more importantly, opening your MacBook will mess up you windows on your big monitor.
+If you're anything like me, you've probably got an iPhone that is a couple of generations old sitting unused in a box. Now that you're locked in your home because of the little SARS-CoV-2 virii floating around these days, you may need video conferencing _and_ screen sharing on the same call; the days of flubbing it with your iPad are over. Of course, you MacBook has a camera built in, but it sucks, and more importantly, opening your MacBook will mess up you windows on your big monitor.
 
-The solution? Buy a webcam on Amazon... But delivery is now over 1 month becuase Amazon only delivers toilet paper and pasta, and [apparently can't afford to pay their driver's sick leave](https://www.snopes.com/fact-check/amazon-donations-sick-leave/)? Whatever.
+The solution? Buy a webcam on Amazon... But delivery is now over 1 month because Amazon only delivers toilet paper and pasta, and [apparently can't afford to pay their driver's sick leave](https://www.snopes.com/fact-check/amazon-donations-sick-leave/)? Whatever.
 
 You know there is a better way... You know you that 12-megapixel Sony Exmos RS camera with it's six-element lens on your old iPhone 7 is a gazillion times better than whatever top-of-line webcam Logitech is trying to sell you. Also, you're webcam now has resale value and it's 2GHz+ quad-core processor. If that is your predicament, then this repo is for you.
 
